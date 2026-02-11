@@ -1,0 +1,145 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F6F6F7;
+    color: #111111;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(135deg, #8B1E3F, #B11226);
+    color: #FFFFFF;
+    padding: 80px 0;
+    text-align: center;
+}
+
+header h1,
+header p,
+header span,
+header a {
+    color: #FFFFFF !important;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.06);
+}
+
+h2 {
+    font-weight: 700;
+    color: #111111;
+    border-left: 6px solid #8B1E3F;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    background-color: #24292F;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-main:hover {
+    background-color: #1B1F23;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.card,
+.repo-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    padding: 20px;
+}
+
+.repo-card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-6px);
+}
+
+.repo-card .card-title {
+    color: #111111;
+    font-weight: 700;
+}
+
+.repo-card .card-text {
+    color: #444444;
+}
+
+#followers-container {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 40px 60px;
+    margin-top: 20px;
+}
+
+.follower-card {
+    text-align: center;
+}
+
+.follower-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid #E5E5E5;
+    display: block;
+    margin: 0 auto 10px auto;
+    transition: all 0.3s ease;
+}
+
+.follower-img:hover {
+    border-color: #24292F;
+    transform: scale(1.1);
+}
+
+.follower-name {
+    font-weight: 600;
+    color: #111111;
+}
+
+footer {
+    background: linear-gradient(135deg, #8B1E3F, #B11226);
+    color: #FFFFFF;
+    padding: 2.5rem 0;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+footer p,
+footer span,
+footer a {
+    color: #FFFFFF !important;
+}
+
+@media (max-width: 768px) {
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .btn-main {
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+
+    #followers-container {
+        grid-template-columns: 1fr;
+    }
+}
